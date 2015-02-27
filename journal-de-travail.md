@@ -23,4 +23,4 @@
 
 ### Base de données
 
-![](http://imgur.com/uHSnFC6)
+![](http://i.imgur.com/uHSnFC6.png?1)
