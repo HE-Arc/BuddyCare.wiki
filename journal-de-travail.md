@@ -18,3 +18,8 @@
 
 ### Vues
 * Mockup des vues, disponible ici: http://imgur.com/a/CTKNI
+
+## Semaine 9
+
+### Base de données
+![tst](C:\Users\daniel.decarval\Documents\Inf3DLMb\DeveloppementWeb\ProjetRubyOnRails\Base de données.png)
